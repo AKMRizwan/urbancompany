@@ -1,0 +1,18 @@
+2026/04/09-10:31:35.729 4050 Creating DB C:\Users\smith\AppData\Local\Temp\flutter_tools.1d76bec6\flutter_tools_chrome_device.ea2af940\Default\IndexedDB\http_localhost_58203.indexeddb.leveldb since it was missing.
+2026/04/09-10:31:35.736 4050 Reusing MANIFEST C:\Users\smith\AppData\Local\Temp\flutter_tools.1d76bec6\flutter_tools_chrome_device.ea2af940\Default\IndexedDB\http_localhost_58203.indexeddb.leveldb/MANIFEST-000001
+2026/04/09-10:31:35.743 7d88 Level-0 table #5: started
+2026/04/09-10:31:35.746 7d88 Level-0 table #5: 1262 bytes OK
+2026/04/09-10:31:35.747 7d88 Delete type=0 #3
+2026/04/09-10:31:35.748 7d88 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/09-15:53:55.319 808 Level-0 table #7: started
+2026/04/09-15:53:55.320 808 Level-0 table #7: 25146 bytes OK
+2026/04/09-15:53:55.321 808 Delete type=0 #4
+2026/04/09-15:53:55.321 808 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/04/09-15:53:55.321 808 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x01\x02\x012\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x009\x002\x006\x001\x002\x004\x009\x003\x001\x008\x009\x00:\x00w\x00e\x00b\x00:\x001\x00c\x005\x008\x005\x005\x003\x00c\x007\x001\x004\x00b\x00b\x00b\x000\x00f\x004\x002\x008\x00e\x00e\x00c' @ 122 : 1
+2026/04/09-15:53:55.321 808 Compacting 1@1 + 1@2 files
+2026/04/09-15:53:55.322 808 Generated table #8@1: 36 keys, 2889 bytes
+2026/04/09-15:53:55.322 808 Compacted 1@1 + 1@2 files => 2889 bytes
+2026/04/09-15:53:55.322 808 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/09-15:53:55.323 808 Delete type=2 #5
+2026/04/09-15:53:55.323 808 Delete type=2 #7
+2026/04/09-15:53:55.324 808 Manual compaction at level-1 from '\x00\x03\x01\x02\x012\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x009\x002\x006\x001\x002\x004\x009\x003\x001\x008\x009\x00:\x00w\x00e\x00b\x00:\x001\x00c\x005\x008\x005\x005\x003\x00c\x007\x001\x004\x00b\x00b\x00b\x000\x00f\x004\x002\x008\x00e\x00e\x00c' @ 122 : 1 .. (end); will stop at (end)
